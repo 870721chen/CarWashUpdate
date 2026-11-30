@@ -1,6 +1,6 @@
 {
-  "version": "0.05",
+  "version": "0.06",
   "download_url": "https://github.com/870721chen/CarWashUpdate/releases/download/v0.05/CarWash.exe",
-  "sha256": "0926d64e96ad8429053f8c45631a9f8416e46694aa1c82ebee0634dceb68b27c",
-  "release_notes": "增加客戶合併 修改新增客戶與車輛限制。"
+  "sha256": "d66aa0e61e68cc6a73cb1de7f7eed7fe24b810e3e8b6e05811a038f4a66f6b91",
+  "release_notes": "介面優化"
 }
